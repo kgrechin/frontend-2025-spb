@@ -1,0 +1,13 @@
+.Input {
+  border: none;
+  outline: none;
+}
+
+.Input_secondary {
+  color: var(--color_text_primary);
+  background: var(--background_secondary);
+}
+
+.Input_secondary::placeholder {
+  color: var(--color_text_secondary--alpha);
+}

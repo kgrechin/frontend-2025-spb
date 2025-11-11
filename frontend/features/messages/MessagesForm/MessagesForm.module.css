@@ -1,0 +1,11 @@
+.MessagesForm {
+  width: 100%;
+}
+
+.MessagesForm_textarea {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--background_main);
+}
+

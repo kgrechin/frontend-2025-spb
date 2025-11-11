@@ -1,0 +1,23 @@
+.UsersAuthForm {
+  flex: 1;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.UsersAuthForm label,
+.UsersAuthForm_input,
+.UsersAuthForm_button {
+  width: 100%;
+  max-width: 340px;
+}
+
+.UsersAuthForm_input,
+.UsersAuthForm_button {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.UsersAuthForm_button {
+  margin-bottom: 16px;
+}

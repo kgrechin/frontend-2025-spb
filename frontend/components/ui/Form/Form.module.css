@@ -1,0 +1,10 @@
+.Form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.Form_row {
+  gap: 8px;
+  flex-direction: row;
+}

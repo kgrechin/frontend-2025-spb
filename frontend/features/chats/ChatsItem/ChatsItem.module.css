@@ -1,0 +1,50 @@
+.ChatsItem {
+  display: flex;
+  padding: 8px;
+  gap: 12px;
+  border-radius: 12px;
+  background: var(--background_main);
+  transition: background 0.2s ease-in;
+  text-decoration: none;
+}
+
+.ChatsItem:hover {
+  background: var(--background_main--hover);
+}
+
+.ChatsItem:active {
+  background: var(--background_main--active);
+}
+
+.ChatsItem_meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ChatsItem_metaTitle.ChatsItem_metaTitle,
+.ChatsItem_metaMessage.ChatsItem_metaMessage {
+  display: -webkit-box;
+  line-clamp: 1;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ChatsItem_time {
+  margin-top: 4px;
+  display: flex;
+  margin-left: auto;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.ChatsItem_time svg {
+  color: var(--color_text_primary);
+}
+
+@media screen and (max-width: 580px) {
+  .ChatsItem {
+    border-radius: 8px;
+  }
+}

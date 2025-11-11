@@ -1,0 +1,51 @@
+.MessagesItem {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  border-radius: 8px;
+  background: #272832;
+  max-width: 80%;
+  width: fit-content;
+  animation: left-scale 0.3s;
+}
+
+.MessagesItem_my {
+  align-self: flex-end;
+  background: var(--background_deep_violet);
+  animation: right-scale 0.3s;
+}
+
+.MessagesItem_time {
+  display: flex;
+  margin-top: 4px;
+  gap: 4px;
+  align-self: flex-end;
+}
+
+.MessagesItem_time svg {
+  color: var(--color_text_secondary);
+}
+
+@keyframes left-scale {
+  from {
+    transform: scale(0);
+    transform-origin: bottom left;
+  }
+
+  to {
+    transform: scale(1);
+    transform-origin: bottom left;
+  }
+}
+
+@keyframes right-scale {
+  from {
+    transform: scale(0);
+    transform-origin: bottom right;
+  }
+
+  to {
+    transform: scale(1);
+    transform-origin: bottom right;
+  }
+}

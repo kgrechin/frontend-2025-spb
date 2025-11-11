@@ -1,0 +1,36 @@
+:root {
+  --background-body: #141414;
+  --background-gradient: conic-gradient(
+    from 90deg at 50% 50%,
+    #0cf 59deg,
+    #0026ff 122deg,
+    #a500c6 150deg,
+    #0cf 241deg,
+    #0026ff 299deg,
+    #a500c6 360deg
+  );
+
+  --background--transparent: #00000000;
+
+  --background_main: #17181c;
+  --background_primary: #e7e7e7;
+  --background_secondary: #272832;
+  --background_main--hover: #272832;
+  --background_main--active: #383a42;
+  --background_main--alpha: #17181ce6;
+
+  --background_deep_violet: linear-gradient(
+    135deg,
+    #252746 0%,
+    #1e2340 30%,
+    #2a2550 70%,
+    #252746 100%
+  );
+
+  --color_text_primary: #e7e7e7;
+  --color_text_primary--inverse: #181818;
+  --color_text_secondary: #a0a2a7;
+  --color_text_secondary--alpha: #828488;
+  --color_text_link: #0170eb;
+  --color_text_link--hover: #5598e4;
+}

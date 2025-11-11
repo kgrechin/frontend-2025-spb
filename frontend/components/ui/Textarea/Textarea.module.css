@@ -1,0 +1,16 @@
+.Textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  background: inherit;
+  color: var(--color_text_primary);
+}
+
+.Textarea::-webkit-scrollbar {
+  display: none;
+}

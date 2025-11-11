@@ -1,0 +1,29 @@
+.Header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 580px;
+  border-radius: 14px;
+  margin-inline: auto;
+  height: 60px;
+  flex-shrink: 0;
+  position: relative;
+  background: var(--background_main);
+  padding: 8px;
+}
+
+.Header::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  z-index: -1;
+  border-radius: 14px;
+  background: var(--background-gradient);
+  filter: blur(50px);
+}
+
+@media screen and (max-width: 580px) {
+  .Header {
+    border-radius: 6px;
+  }
+}

@@ -1,0 +1,30 @@
+.Container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 580px;
+  border-radius: 16px;
+  margin-inline: auto;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  background: var(--background_main);
+  position: relative;
+  flex: 1;
+}
+
+.Container_transparent {
+  opacity: 1;
+  border-radius: 0;
+  background: var(--background--transparent);
+}
+
+.Container::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (max-width: 580px) {
+  .Container {
+    border-radius: 8px;
+  }
+}

@@ -1,0 +1,19 @@
+.AvatarCard_wrapper {
+  display: flex;
+  gap: 12px;
+}
+
+.AvatarCard_meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.AvatarCard_title
+.AvatarCard_subtitle {
+   display: -webkit-box;
+  line-clamp: 1;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

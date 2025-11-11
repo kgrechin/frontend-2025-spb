@@ -1,0 +1,12 @@
+.ChatsList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+}
+
+@media screen and (max-width: 580px) {
+  .ChatsList {
+    padding: 4px;
+  }
+}

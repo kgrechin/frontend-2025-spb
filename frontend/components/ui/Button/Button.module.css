@@ -1,0 +1,61 @@
+.Button {
+  border: none;
+  outline: none;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s ease-in, color 0.2s ease-in, filter 0.2s ease-in;
+}
+
+.Button_disabled {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.Button_default {
+  color: var(--color_text_primary);
+  background: var(--background_main);
+}
+
+.Button_default:hover {
+  background: var(--background_main--hover);
+}
+
+.Button_default:active {
+  background: var(--background_main--active);
+}
+
+.Button_link {
+  background: transparent;
+  color: var(--color_text_link);
+}
+
+.Button_link:hover {
+  color: var(--color_text_link--hover);
+}
+
+.Button_primary {
+  color: var(--color_text_primary--inverse);
+  background: var(--background_primary);
+}
+
+.Button_violet {
+  color: var(--color_text_primary);
+  filter: brightness(125%);
+  background: var(--background_deep_violet);
+}
+
+.Button_violet:hover {
+  filter: brightness(150%);
+}
+
+.Button_violet:active {
+  filter: brightness(200%);
+}
+
+.Button_rounded {
+  border-radius: 50%;
+}
